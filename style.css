@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.hero-section{
+    background-image: url('Images/HeroImage.png');
+    background-size: cover;
+    height: 100vh;
+}
+header{
+    display: flex;
+    gap: 400px;
+    background-color: #E5F5EE;
+    padding: 1px 20px;
+    border-bottom: 1px solid #C5E8D9;
+}
+nav{
+    display: flex;
+    gap: 30px;
+    padding: 25px;
+}
+nav a{
+    text-decoration: none;
+    font-weight: bold;
+    color: #123B30;
+}
+nav a:hover {
+    color: #078653;
+}
+
+header .logo{
+    padding: 15px;
+    display: flex;
+    align-items: center;
+}
+
+footer{
+    background-color: #E5F5EE;
+    padding: 10px;
+    text-align: center;
+    border-top: 1px solid #C5E8D9;
+}
