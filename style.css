@@ -234,3 +234,102 @@ article{
     font-size: 16px;
     margin: 10px;
 }
+
+.contact-content{
+    padding: 20px;
+    text-align: center;
+    align-items: center;
+    margin-top: 100px;
+    line-height: 1.6;
+}
+
+
+form{
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 12px;
+}
+
+
+
+.form-content{
+    margin-bottom: 20px;
+}
+
+.form-content label{
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 17px;
+}
+.form-content input{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid var(--border-color);
+    border-radius: 25px;
+}
+
+.form-buttons{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.form-buttons input{
+    background-color: var(--button-bg);
+    color: var(--button-text);
+    padding: 10px 15px;
+    border: none;
+    border-radius: 35px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.form-content select{
+    width: 50%;
+    text-align: center;
+    font-size: 16px;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid var(--border-color);
+    border-radius: 25px;
+}
+
+.cost-options, .who-can-join-options{
+    display: flex;
+    flex-wrap: wrap;          
+    align-items: center;
+    gap: 8px;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.checkbox-group{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.join-title , .cost-title{
+    display: inline-block;
+    font-weight: bold;
+    margin-right: 350px;
+}
+
+.cost-options input,
+.who-can-join-options input{
+    width: 18px;
+    height: 18px;
+    accent-color: var(--button-bg);
+    cursor: pointer;
+}
+
+.description textarea{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 15px;
+}
