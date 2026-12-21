@@ -333,3 +333,105 @@ form{
     margin-top: 5px;
     border-radius: 15px;
 }
+
+.profile-section{
+    margin-top: 110px;
+    margin-left: 40px;
+}
+
+.profile-section h1{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 50px;
+}
+
+.profile-picture img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.profile-picture{
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.profile-picture p{
+    font-size: 40px;
+    margin-left: 80px;
+    margin-top: 60px;
+}
+
+.profile-details{
+    margin-bottom: 20px;
+}
+
+.profile-details h2, .profile-interests h2{
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.profile-details ul{
+    list-style: none;
+    padding: 0;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.profile-interests{
+    margin-bottom: 40px;
+}
+
+.profile-interests ul{
+    display: flex;
+    gap: 10px;
+}
+
+.profile-interests li{
+    list-style: none;
+    padding: 0;
+    font-size: 18px;
+    line-height: 1.6;
+    border: 1px solid black;
+    padding: 5px 10px;
+    border-radius: 25px;
+}
+
+
+.my-events{
+    margin: 0 40px 30px 0;
+}
+
+.my-events h2{
+    margin: 30px 0 12px;
+    color: var(--button-bg);
+}
+
+.my-events table{
+    width: 100%;
+    border-collapse: collapse;   
+    background: #e5caca;
+}
+
+.my-events th,
+.my-events td{
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #0c0b0b;
+}
+
+.my-events th{
+    background: var(--button-bg);
+    color: var(--button-text);
+}
+
+
+
+.my-events ol{
+    background:  #e5caca;
+    padding: 15px 15px 15px 40px;
+    border-left: 6px solid var(--button-bg);
+    line-height: 2;
+}
+
