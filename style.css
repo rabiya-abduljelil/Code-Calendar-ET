@@ -191,3 +191,46 @@ footer{
     gap: 20px;
     margin-top: 25px;
 }
+
+.how-it-works li{
+    margin-bottom: 50px;
+}
+
+
+.events-content{
+    padding: 20px;
+    text-align: center;
+    align-items: center;
+    margin-top: 100px;
+    line-height: 1.6;
+}
+
+article{
+    background-color: var(--card-bg);
+    padding: 20px;
+    margin:20px 0;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(61, 12, 24, 0.12);
+    width: 380px;
+    height: 350px;
+    line-height: 1.6;
+}
+
+.events-list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.events-list button{
+    background-color: var(--button-bg);
+    color: var(--button-text);
+    padding: 10px 15px;
+    border: none;
+    border-radius: 35px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 10px;
+}
